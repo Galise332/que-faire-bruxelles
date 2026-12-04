@@ -1,6 +1,6 @@
 ---
 title: "Bozar: concerten, tentoonstellingen en film in het art-decopaleis van Victor Horta"
-description: "Het Paleis voor Schone Kunsten van Victor Horta, open sinds 1928, brengt tentoonstellingen, concerten, films en activiteiten voor kinderen samen in de Ravensteinstraat, vijf minuten van het Centraal Station."
+description: "Het Paleis voor Schone Kunsten van Victor Horta, open sinds 1928, brengt tentoonstellingen, concerten, films en kinderactiviteiten samen, vijf minuten van het Centraal Station."
 date: 2026-12-04
 category: sorties
 address: "Rue Ravenstein 23, 1000 Bruxelles"
