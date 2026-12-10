@@ -10,7 +10,7 @@ image: ../img/musee-de-la-ville-de-bruxelles.jpg
 image_credit: "Photo : Musée de la Ville de Bruxelles"
 ---
 
-Manneken-Pis-ul pe care turiștii îl fotografiază la colțul străzii rue du Chêne este o copie. Originalul, sculptat de Jérôme Duquesnoy începând din 1619, este păstrat din 1966 la Muzeul Orașului Bruxelles, în Grand-Place. Muzeul ocupă Maison du Roi, în neerlandeză Broodhuis, marea clădire neogotică aflată vizavi de Primărie. Pentru muzeul însuși, clădirea este piesa sa de căpătâi: un edificiu din ultimul sfert al secolului al XIX-lea, ridicat pe locul unei vechi hale a pâinii.
+Manneken-Pis-ul pe care turiștii îl fotografiază la colțul străzii rue du Chêne este o copie. Originalul, sculptat de Jérôme Duquesnoy în 1619, este păstrat din 1966 la Muzeul Orașului Bruxelles, în Grand-Place. Muzeul ocupă Maison du Roi, în neerlandeză Broodhuis, marea clădire neogotică aflată vizavi de Primărie. Pentru muzeul însuși, clădirea este piesa sa de căpătâi: un edificiu din ultimul sfert al secolului al XIX-lea, ridicat pe locul unei vechi hale a pâinii.
 
 ## Ce poți face aici
 

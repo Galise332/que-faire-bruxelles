@@ -7,7 +7,7 @@ address: "Place de l'Atomium 1, 1020 Bruxelles"
 website: "https://www.atomium.be"
 maps: "https://www.google.com/maps/search/?api=1&query=Atomium+Place+de+l%27Atomium+1+1020+Bruxelles"
 image: ../img/atomium.jpg
-image_credit: "Photo : Atomium"
+image_credit: "Photo : ©Atomium - Lio Photography"
 ---
 
 Все видели его на открытке, но многие жители Брюсселя ни разу не заходили внутрь. Atomium, построенный для Всемирной выставки 1958 года и отреставрированный в 2004–2006 годах, сам называет себя «символом Брюсселя и Бельгии». Каждый год его посещают более 800 000 человек. И внутри он не менее интересен, чем снаружи.

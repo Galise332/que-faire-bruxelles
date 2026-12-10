@@ -7,7 +7,7 @@ address: "Place de l'Atomium 1, 1020 Bruxelles"
 website: "https://www.atomium.be"
 maps: "https://www.google.com/maps/search/?api=1&query=Atomium+Place+de+l%27Atomium+1+1020+Bruxelles"
 image: ../img/atomium.jpg
-image_credit: "Photo : Atomium"
+image_credit: "Photo : ©Atomium - Lio Photography"
 ---
 
 We hebben het allemaal al op een postkaart gezien, maar veel Brusselaars zijn er nooit binnen geweest. Het Atomium, gebouwd voor de Wereldtentoonstelling van 1958 en gerenoveerd tussen 2004 en 2006, noemt zichzelf "het symbool van Brussel en België". Meer dan 800.000 mensen bezoeken het elk jaar. En de binnenkant is de omweg net zo waard als het silhouet.

@@ -10,7 +10,7 @@ image: ../img/musee-de-la-ville-de-bruxelles.jpg
 image_credit: "Photo : Musée de la Ville de Bruxelles"
 ---
 
-Het Manneken-Pis dat toeristen fotograferen op de hoek van de Eikstraat is een kopie. Het origineel, vanaf 1619 gebeeldhouwd door Jérôme Duquesnoy, wordt sinds 1966 bewaard in het Museum van de Stad Brussel, op de Grote Markt. Het museum is gevestigd in het Broodhuis, in het Frans Maison du Roi, het grote neogotische gebouw tegenover het stadhuis. Voor het museum zelf is dat zijn pronkstuk: een gebouw uit het laatste kwart van de 19e eeuw, opgetrokken op de plek van een vroegere broodhal.
+Het Manneken-Pis dat toeristen fotograferen op de hoek van de Eikstraat is een kopie. Het origineel, in 1619 gebeeldhouwd door Jérôme Duquesnoy, wordt sinds 1966 bewaard in het Museum van de Stad Brussel, op de Grote Markt. Het museum is gevestigd in het Broodhuis, in het Frans Maison du Roi, het grote neogotische gebouw tegenover het stadhuis. Voor het museum zelf is dat zijn pronkstuk: een gebouw uit het laatste kwart van de 19e eeuw, opgetrokken op de plek van een vroegere broodhal.
 
 ## Wat je er doet
 

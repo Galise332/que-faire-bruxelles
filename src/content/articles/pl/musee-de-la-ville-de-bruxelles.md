@@ -10,7 +10,7 @@ image: ../img/musee-de-la-ville-de-bruxelles.jpg
 image_credit: "Photo : Musée de la Ville de Bruxelles"
 ---
 
-Manneken-Pis, którego turyści fotografują na rogu rue du Chêne, to kopia. Oryginał, rzeźbiony przez Jérôme'a Duquesnoya od 1619 roku, jest przechowywany od 1966 roku w Musée de la Ville de Bruxelles, przy Grand-Place. Muzeum mieści się w Maison du Roi, po niderlandzku Broodhuis, dużym neogotyckim budynku naprzeciwko ratusza. Dla samego muzeum to jego najcenniejszy eksponat: gmach z ostatniej ćwierci XIX wieku, wzniesiony w miejscu dawnej hali chlebowej.
+Manneken-Pis, którego turyści fotografują na rogu rue du Chêne, to kopia. Oryginał, wyrzeźbiony przez Jérôme'a Duquesnoya w 1619 roku, jest przechowywany od 1966 roku w Musée de la Ville de Bruxelles, przy Grand-Place. Muzeum mieści się w Maison du Roi, po niderlandzku Broodhuis, dużym neogotyckim budynku naprzeciwko ratusza. Dla samego muzeum to jego najcenniejszy eksponat: gmach z ostatniej ćwierci XIX wieku, wzniesiony w miejscu dawnej hali chlebowej.
 
 ## Co tu robić
 

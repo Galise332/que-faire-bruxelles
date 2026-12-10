@@ -1,16 +1,16 @@
 ---
-title: "Atelier 210: concertos, teatro e álbuns ouvidos no escuro em Etterbeek"
-description: "Na Chaussée Saint-Pierre, o Atelier 210 mistura concertos, teatro, dança e stand-up. A sua Blackout Session põe um álbum inteiro a tocar no escuro, a preço livre."
+title: "atelier210: concertos, teatro e álbuns ouvidos no escuro em Etterbeek"
+description: "Na Chaussée Saint-Pierre, atelier210 mistura concertos, teatro, dança e stand-up. A sua Blackout Session põe um álbum inteiro a tocar no escuro, a preço livre."
 date: 2026-12-08
 category: sorties
 address: "Chaussée Saint-Pierre 210, 1040 Etterbeek"
 website: "https://www.atelier210.be/"
 maps: "https://www.google.com/maps/search/?api=1&query=Atelier+210+Chaussee+Saint-Pierre+210+1040+Etterbeek"
 image: ../img/atelier-210.jpg
-image_credit: "Photo : Atelier 210"
+image_credit: "Photo : atelier210"
 ---
 
-Basta subir três lanços de escadas na Chaussée Saint-Pierre para dar com um bar, uma sala e uma programação que não se parece com nenhuma outra. O Atelier 210 apresenta-se como um lugar de criação e difusão aberto a tudo: música, dança, teatro, performance, encontros. Numa noite é um concerto, na seguinte uma peça, ao fim de semana uma festa. Muitas vezes vem-se por um nome no cartaz e volta-se pelo ambiente.
+Basta subir três lanços de escadas na Chaussée Saint-Pierre para dar com um bar, uma sala e uma programação que não se parece com nenhuma outra. atelier210 apresenta-se como um lugar de criação e difusão aberto a tudo: música, dança, teatro, performance, encontros. Numa noite é um concerto, na seguinte uma peça, ao fim de semana uma festa. Muitas vezes vem-se por um nome no cartaz e volta-se pelo ambiente.
 
 ## O que se faz
 
@@ -26,7 +26,7 @@ Para curiosos que gostam de descobrir sem saber exatamente o que vão ver, para 
 
 - **Morada**: Chaussée Saint-Pierre 210, 1040 Etterbeek.
 - **Abertura**: o bar e as portas abrem 1 hora antes de cada sessão (19h30 para uma Blackout Session que começa às 20h30).
-- **Preços**: preço livre nas Blackout Sessions; 8 a 12 € nos espetáculos de Noël au théâtre; os preços estão indicados em cada página da agenda.
+- **Preços**: a maioria dos espetáculos (teatro, dança, performance) funciona em regime de «pay what you can»: cada um paga de acordo com as suas possibilidades. Preço livre nas Blackout Sessions; 8 a 12 € nos espetáculos de Noël au théâtre; os preços estão indicados em cada página da agenda.
 - **Metro**: Mérode (linhas 1 e 5), a 500 m. **Elétrico** 81, paragem Place Saint-Pierre, a 300 m. **Autocarro** 27, 80 e 36.
 - **Acessibilidade**: três lanços de escadas levam ao bar e à sala; os degraus são inevitáveis.
 - **Carro**: não há parque de estacionamento e estacionar no bairro nem sempre é fácil.

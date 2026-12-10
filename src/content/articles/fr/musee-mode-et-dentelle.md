@@ -10,15 +10,15 @@ image: ../img/musee-mode-et-dentelle.webp
 image_credit: "Photo : Musée Mode & Dentelle"
 ---
 
-À trois minutes à pied de la Grand-Place, rue de la Violette, le Musée Mode & Dentelle occupe cinq anciennes maisons bruxelloises, héritées des petites parcelles du Moyen Âge. La rue monte, les niveaux ne s'alignent pas d'une maison à l'autre, et c'est tout le charme de la visite. Le musée de la Ville de Bruxelles conserve quelque 20 000 pièces de dentelles, de vêtements et d'accessoires, du XVIe siècle à aujourd'hui.
+À trois minutes à pied de la Grand-Place, rue de la Violette, le Musée Mode & Dentelle occupe cinq anciennes maisons bruxelloises, héritées des petites parcelles du Moyen Âge. La rue monte, les niveaux ne s'alignent pas d'une maison à l'autre, et c'est tout le charme de la visite. Le Musée Mode & Dentelle conserve quelque 20 000 pièces de dentelles, de vêtements et d'accessoires, du XVIe siècle à aujourd'hui.
 
 ## Ce qu'on y fait
 
 La visite se partage entre trois espaces. Le **Triplex** accueille les grandes expositions temporaires, qui durent de 7 à 9 mois. Jusqu'au 10 janvier 2027, « Simplicities » explore la simplicité du vêtement sur plus de deux siècles : les moments où la mode tend vers l'épure, la fonction et le naturel, un thème encore peu étudié.
 
-La **Chambre des Dentelles** raconte l'histoire et la confection de ce textile. Pour protéger les pièces, l'équipe en renouvelle le contenu un an sur deux ; on y voit actuellement une nouvelle acquisition, une dentelle de près de deux mètres sur deux entièrement réalisée à la main, à l'aiguille. Le **Studio**, enfin, est l'espace consacré à l'étude des collections.
+La **Chambre des Dentelles** raconte l'histoire et la confection de ce textile. Pour protéger les pièces, l'équipe renouvelle la présentation tous les deux ans. On y voit actuellement, dans une nouvelle vitrine panorama, un ensemble signé Nicolas Di Felice pour Jean Paul Gaultier, issu de la collection haute couture automne-hiver 2024 : une robe, une culotte, un body, des bottes et des échantillons de dentelle. Le **Studio**, enfin, est l'espace consacré à l'étude des collections.
 
-Bon à savoir avant d'entrer : le musée est volontairement sombre. Le textile craint la poussière et la lumière, les pièces sont donc éclairées à 50 lux maximum. Des lampes de lecture sont prêtées par les gardiens, et un guide de visite existe pour chaque espace, en papier ou via un code QR.
+Bon à savoir avant d'entrer : le musée est sombre, et ce sont les normes de conservation qui l'imposent. Le textile craint la poussière et la lumière, les pièces sont donc éclairées à 50 lux maximum. Des lampes de lecture sont prêtées par les gardiens, et un guide de visite existe, en papier ou via un code QR, sauf pour l'exposition « Simplicities ».
 
 Le musée organise aussi des « Leçons de Mode », des rencontres autour de la création : la 39e a lieu le 15 décembre 2026.
 
@@ -29,7 +29,7 @@ Les curieux de mode et de savoir-faire, évidemment, mais aussi tous ceux qui ch
 ## Infos pratiques
 
 - **Horaires** : du mardi au dimanche, de 10h à 17h. Fermé le lundi et les 1er janvier, 1er mai, 1er novembre, 11 novembre et 25 décembre. Fermeture à 16h les 24 et 31 décembre.
-- **Fermetures à prévoir** : musée fermé du 12 au 29 janvier 2027, puis ouvert partiellement (Studio et Chambre des Dentelles, gratuits) du 30 janvier au 2 mai 2027.
+- **Fermetures à prévoir** : musée fermé du 12 au 29 janvier 2027, puis ouvert partiellement (Studio et Chambre des Dentelles, gratuits) du 30 janvier au 2 mai 2027, puis fermeture complète du 4 au 13 mai 2027.
 - **Prix** : 10 € adultes, 7 € dès 65 ans, 5 € pour les étudiants de plus de 18 ans et les habitants de la Ville de Bruxelles. Gratuit pour les moins de 18 ans, avec la Brussels Card ou le Museumpass, et le premier dimanche du mois.
 - **Réservation** : conseillée via la billetterie en ligne du musée.
 - **Accès** : tram 4 et 10 (arrêt Bourse), métro 1 et 5 (Gare Centrale ou De Brouckère), bus 33, 48 et 95 (arrêt Grand-Place). Gare Centrale à 6 minutes à pied.

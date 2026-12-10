@@ -10,7 +10,7 @@ image: ../img/musee-de-la-ville-de-bruxelles.jpg
 image_credit: "Photo : Musée de la Ville de Bruxelles"
 ---
 
-The Manneken-Pis that tourists photograph on the corner of Rue du Chêne is a copy. The original, sculpted by Jérôme Duquesnoy from 1619 onwards, has been kept since 1966 at the Brussels City Museum, on the Grand-Place. The museum occupies the Maison du Roi, Broodhuis in Dutch, the large neo-Gothic building facing the Town Hall. For the museum itself, the building is its masterpiece: an edifice from the last quarter of the 19th century, built on the site of a former bread market.
+The Manneken-Pis that tourists photograph on the corner of Rue du Chêne is a copy. The original, sculpted by Jérôme Duquesnoy in 1619, has been kept since 1966 at the Brussels City Museum, on the Grand-Place. The museum occupies the Maison du Roi, Broodhuis in Dutch, the large neo-Gothic building facing the Town Hall. For the museum itself, the building is its masterpiece: an edifice from the last quarter of the 19th century, built on the site of a former bread market.
 
 ## What to do there
 

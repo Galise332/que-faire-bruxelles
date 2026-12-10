@@ -7,7 +7,7 @@ address: "Place de l'Atomium 1, 1020 Bruxelles"
 website: "https://www.atomium.be"
 maps: "https://www.google.com/maps/search/?api=1&query=Atomium+Place+de+l%27Atomium+1+1020+Bruxelles"
 image: ../img/atomium.jpg
-image_credit: "Photo : Atomium"
+image_credit: "Photo : ©Atomium - Lio Photography"
 ---
 
 絵はがきで誰もが一度は目にしたことがあるのに、中に入ったことのないブリュッセル市民は少なくありません。1958年の万国博覧会のために建てられ、2004年から2006年にかけて改修された Atomium は、自らを「ブリュッセルとベルギーの象徴」と紹介しています。毎年80万人以上が訪れる場所です。そして内部も、その外観に負けないほど見ごたえがあります。

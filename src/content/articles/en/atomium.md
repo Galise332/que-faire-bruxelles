@@ -7,7 +7,7 @@ address: "Place de l'Atomium 1, 1020 Bruxelles"
 website: "https://www.atomium.be"
 maps: "https://www.google.com/maps/search/?api=1&query=Atomium+Place+de+l%27Atomium+1+1020+Bruxelles"
 image: ../img/atomium.jpg
-image_credit: "Photo : Atomium"
+image_credit: "Photo : ©Atomium - Lio Photography"
 ---
 
 We've all seen it on a postcard, yet many people from Brussels have never been inside. Built for the 1958 World's Fair and renovated between 2004 and 2006, the Atomium describes itself as "the symbol of Brussels and Belgium". More than 800,000 people visit it every year. And the inside is as worth the trip as the silhouette.

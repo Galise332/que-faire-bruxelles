@@ -10,7 +10,7 @@ image: ../img/musee-de-la-ville-de-bruxelles.jpg
 image_credit: "Photo : Musée de la Ville de Bruxelles"
 ---
 
-O Manneken-Pis que os turistas fotografam na esquina da rue du Chêne é uma cópia. O original, esculpido por Jérôme Duquesnoy a partir de 1619, está guardado desde 1966 no Musée de la Ville de Bruxelles, na Grand-Place. O museu ocupa a Maison du Roi, em neerlandês Broodhuis, o grande edifício neogótico em frente à Câmara Municipal. Para o próprio museu, é a sua peça principal: um edifício do último quartel do século XIX, construído no local de um antigo mercado do pão.
+O Manneken-Pis que os turistas fotografam na esquina da rue du Chêne é uma cópia. O original, esculpido por Jérôme Duquesnoy em 1619, está guardado desde 1966 no Musée de la Ville de Bruxelles, na Grand-Place. O museu ocupa a Maison du Roi, em neerlandês Broodhuis, o grande edifício neogótico em frente à Câmara Municipal. Para o próprio museu, é a sua peça principal: um edifício do último quartel do século XIX, construído no local de um antigo mercado do pão.
 
 ## O que fazer
 

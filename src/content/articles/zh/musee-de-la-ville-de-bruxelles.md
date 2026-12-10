@@ -10,7 +10,7 @@ image: ../img/musee-de-la-ville-de-bruxelles.jpg
 image_credit: "Photo : Musée de la Ville de Bruxelles"
 ---
 
-游客们在 rue du Chêne 街角拍照的撒尿小童（Manneken-Pis）其实是复制品。原作由热罗姆·迪凯努瓦（Jérôme Duquesnoy）自1619年起雕刻，自1966年起收藏于大广场上的布鲁塞尔城市博物馆。博物馆位于 Maison du Roi（荷兰语称 Broodhuis），也就是市政厅对面那座宏伟的新哥特式建筑。在博物馆自己看来，这座建筑本身就是它的镇馆之宝：它建于19世纪最后二十五年，所在地原是一座古老的面包市场。
+游客们在 rue du Chêne 街角拍照的撒尿小童（Manneken-Pis）其实是复制品。原作由热罗姆·迪凯努瓦（Jérôme Duquesnoy）于1619年雕刻，自1966年起收藏于大广场上的布鲁塞尔城市博物馆。博物馆位于 Maison du Roi（荷兰语称 Broodhuis），也就是市政厅对面那座宏伟的新哥特式建筑。在博物馆自己看来，这座建筑本身就是它的镇馆之宝：它建于19世纪最后二十五年，所在地原是一座古老的面包市场。
 
 ## 可以做什么
 

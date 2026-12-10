@@ -1,5 +1,5 @@
 ---
-title: "Atomium : visiter les sphères du symbole de Bruxelles, construit pour l'Expo 58"
+title: "Atomium : construite pour l'Expo 58, elle se visite sphère par sphère"
 description: "Cinq sphères accessibles, des expositions sur les arts numériques et le Design Museum compris dans le billet : l'Atomium est ouvert tous les jours de 10h à 18h, à Laeken."
 date: 2026-12-04
 category: activites
@@ -7,10 +7,10 @@ address: "Place de l'Atomium 1, 1020 Bruxelles"
 website: "https://www.atomium.be"
 maps: "https://www.google.com/maps/search/?api=1&query=Atomium+Place+de+l%27Atomium+1+1020+Bruxelles"
 image: ../img/atomium.jpg
-image_credit: "Photo : Atomium"
+image_credit: "Photo : ©Atomium - Lio Photography"
 ---
 
-On l'a tous vu sur une carte postale, mais beaucoup de Bruxellois n'y sont jamais entrés. Construit pour l'Exposition universelle de 1958, rénové entre 2004 et 2006, l'Atomium se présente lui-même comme « le symbole de Bruxelles et de la Belgique ». Plus de 800 000 personnes le visitent chaque année. Et l'intérieur vaut le détour autant que la silhouette.
+On l'a tous vue sur une carte postale, mais beaucoup de Bruxellois n'y sont jamais entrés. Construite pour l'Exposition universelle de 1958, rénovée entre 2004 et 2006, l'Atomium se présente elle-même comme « le symbole de Bruxelles et de la Belgique ». Plus de 800 000 personnes la visitent chaque année. Et l'intérieur vaut le détour autant que la silhouette.
 
 ## Ce qu'on y fait
 

@@ -1,16 +1,16 @@
 ---
-title: "Atelier 210：Etterbeekでコンサート、演劇、そして暗闇でアルバムを聴く夜"
-description: "Chaussée Saint-PierreのAtelier 210は、コンサート、演劇、ダンス、スタンダップを横断する場所。Blackout Sessionでは真っ暗な中でアルバム1枚を通して聴けます。料金は自由。"
+title: "atelier210：Etterbeekでコンサート、演劇、そして暗闇でアルバムを聴く夜"
+description: "Chaussée Saint-Pierreのatelier210は、コンサート、演劇、ダンス、スタンダップを横断する場所。Blackout Sessionでは真っ暗な中でアルバム1枚を通して聴けます。料金は自由。"
 date: 2026-12-08
 category: sorties
 address: "Chaussée Saint-Pierre 210, 1040 Etterbeek"
 website: "https://www.atelier210.be/"
 maps: "https://www.google.com/maps/search/?api=1&query=Atelier+210+Chaussee+Saint-Pierre+210+1040+Etterbeek"
 image: ../img/atelier-210.jpg
-image_credit: "Photo : Atelier 210"
+image_credit: "Photo : atelier210"
 ---
 
-Chaussée Saint-Pierreで階段を3フロア分上がると、バーとホール、そしてほかのどこにも似ていないプログラムが待っています。Atelier 210は、音楽、ダンス、演劇、パフォーマンス、トークと、あらゆるものに開かれた創作と上演の場を掲げています。ある晩はコンサート、翌日は芝居、週末はパーティー。ポスターの名前に惹かれて訪れ、雰囲気が気に入ってまた来る、そんな場所です。
+Chaussée Saint-Pierreで階段を3フロア分上がると、バーとホール、そしてほかのどこにも似ていないプログラムが待っています。atelier210は、音楽、ダンス、演劇、パフォーマンス、トークと、あらゆるものに開かれた創作と上演の場を掲げています。ある晩はコンサート、翌日は芝居、週末はパーティー。ポスターの名前に惹かれて訪れ、雰囲気が気に入ってまた来る、そんな場所です。
 
 ## ここでできること
 
@@ -26,7 +26,7 @@ Chaussée Saint-Pierreで階段を3フロア分上がると、バーとホール
 
 - **住所**：Chaussée Saint-Pierre 210, 1040 Etterbeek
 - **開場**：バーと扉は各公演の1時間前にオープン（20:30開始のBlackout Sessionなら19:30）。
-- **料金**：Blackout Sessionは自由料金。Noël au théâtreの公演は8〜12 €。そのほかの料金はアジェンダの各イベントページに記載。
+- **料金**：演劇、ダンス、パフォーマンスなど公演の多くは「pay what you can」方式で、各自が無理のない範囲で支払います。Blackout Sessionは自由料金。Noël au théâtreの公演は8〜12 €。そのほかの料金はアジェンダの各イベントページに記載。
 - **地下鉄**：Mérode駅（1号線・5号線）から500 m。**トラム** 81番、Place Saint-Pierre停留所から300 m。**バス** 27、80、36番。
 - **アクセシビリティ**：バーとホールへは階段を3フロア分上る必要があり、段差は避けられません。
 - **車**：駐車場はなく、周辺で車を停めるのは簡単ではありません。

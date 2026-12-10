@@ -10,7 +10,7 @@ image: ../img/musee-de-la-ville-de-bruxelles.jpg
 image_credit: "Photo : Musée de la Ville de Bruxelles"
 ---
 
-Turistlerin rue du Chêne'nin köşesinde fotoğrafladığı Manneken-Pis bir kopya. Jérôme Duquesnoy'un 1619'dan itibaren yonttuğu orijinal heykel, 1966'dan beri Grand-Place'taki Brüksel Şehir Müzesi'nde korunuyor. Müze, Felemenkçe adıyla Broodhuis olan Maison du Roi'da, Belediye Sarayı'nın tam karşısındaki büyük neogotik binada yer alıyor. Müzeye göre en değerli parçası binanın kendisi: eski bir ekmek halinin yerine 19. yüzyılın son çeyreğinde inşa edilmiş bir yapı.
+Turistlerin rue du Chêne'nin köşesinde fotoğrafladığı Manneken-Pis bir kopya. Jérôme Duquesnoy'un 1619'da yonttuğu orijinal heykel, 1966'dan beri Grand-Place'taki Brüksel Şehir Müzesi'nde korunuyor. Müze, Felemenkçe adıyla Broodhuis olan Maison du Roi'da, Belediye Sarayı'nın tam karşısındaki büyük neogotik binada yer alıyor. Müzeye göre en değerli parçası binanın kendisi: eski bir ekmek halinin yerine 19. yüzyılın son çeyreğinde inşa edilmiş bir yapı.
 
 ## Burada ne yapılır
 

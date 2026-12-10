@@ -10,7 +10,7 @@ image: ../img/musee-de-la-ville-de-bruxelles.jpg
 image_credit: "Photo : Musée de la Ville de Bruxelles"
 ---
 
-Le Manneken-Pis que les touristes photographient au coin de la rue du Chêne est une copie. L'original, sculpté par Jérôme Duquesnoy à partir de 1619, est conservé depuis 1966 au Musée de la Ville de Bruxelles, sur la Grand-Place. Le musée occupe la Maison du Roi, en néerlandais Broodhuis, le grand bâtiment néo-gothique qui fait face à l'Hôtel de Ville. Pour le musée lui-même, c'est sa pièce maîtresse : un édifice du dernier quart du 19e siècle, bâti à l'emplacement d'une ancienne halle aux pains.
+Le Manneken-Pis que les touristes photographient au coin de la rue du Chêne est une copie. L'original, sculpté par Jérôme Duquesnoy en 1619, est conservé depuis 1966 au Musée de la Ville de Bruxelles, sur la Grand-Place. Le musée occupe la Maison du Roi, en néerlandais Broodhuis, le grand bâtiment néo-gothique qui fait face à l'Hôtel de Ville. Pour le musée lui-même, c'est sa pièce maîtresse : un édifice du dernier quart du 19e siècle, bâti à l'emplacement d'une ancienne halle aux pains.
 
 ## Ce qu'on y fait
 

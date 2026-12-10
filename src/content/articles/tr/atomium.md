@@ -7,7 +7,7 @@ address: "Place de l'Atomium 1, 1020 Bruxelles"
 website: "https://www.atomium.be"
 maps: "https://www.google.com/maps/search/?api=1&query=Atomium+Place+de+l%27Atomium+1+1020+Bruxelles"
 image: ../img/atomium.jpg
-image_credit: "Photo : Atomium"
+image_credit: "Photo : ©Atomium - Lio Photography"
 ---
 
 Hepimiz onu bir kartpostalda görmüşüzdür, ama pek çok Brükselli içine hiç girmemiştir. 1958 Dünya Fuarı için inşa edilen ve 2004 ile 2006 arasında yenilenen Atomium, kendisini "Brüksel'in ve Belçika'nın simgesi" olarak tanıtıyor. Her yıl 800 000'den fazla kişi tarafından ziyaret ediliyor. Ve içi, dış görünüşü kadar görülmeye değer.

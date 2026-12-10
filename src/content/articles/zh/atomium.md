@@ -7,7 +7,7 @@ address: "Place de l'Atomium 1, 1020 Bruxelles"
 website: "https://www.atomium.be"
 maps: "https://www.google.com/maps/search/?api=1&query=Atomium+Place+de+l%27Atomium+1+1020+Bruxelles"
 image: ../img/atomium.jpg
-image_credit: "Photo : Atomium"
+image_credit: "Photo : ©Atomium - Lio Photography"
 ---
 
 大家都在明信片上见过它，但很多布鲁塞尔人从没进去过。Atomium 为 1958 年世界博览会而建，2004 年至 2006 年间翻修，它自称是“布鲁塞尔和比利时的象征”。每年有超过 800 000 人前来参观。而它的内部和外观一样值得一看。

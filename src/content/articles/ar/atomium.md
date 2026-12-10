@@ -7,7 +7,7 @@ address: "Place de l'Atomium 1, 1020 Bruxelles"
 website: "https://www.atomium.be"
 maps: "https://www.google.com/maps/search/?api=1&query=Atomium+Place+de+l%27Atomium+1+1020+Bruxelles"
 image: ../img/atomium.jpg
-image_credit: "Photo : Atomium"
+image_credit: "Photo : ©Atomium - Lio Photography"
 ---
 
 رأيناه جميعًا على بطاقة بريدية، لكن كثيرًا من سكان بروكسل لم يدخلوه قط. شُيّد Atomium للمعرض العالمي عام 1958، ورُمّم بين 2004 و2006، ويقدّم نفسه بوصفه "رمز بروكسل وبلجيكا". يزوره أكثر من 800 000 شخص كل عام. والداخل يستحق الزيارة بقدر ما يستحقها شكله الخارجي.
