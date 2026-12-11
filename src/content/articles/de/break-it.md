@@ -18,12 +18,12 @@ Nur wenige Schritte vom Fischmarkt entfernt betritt man hinter einer Schaufenste
 Fünf Workshops, alles Material inklusive, auf Französisch oder Englisch geleitet:
 
 - **Parfümkreation**: 1 Std., man komponiert seinen eigenen Duft aus Kopf-, Herz- und Basisnoten und geht mit seinem Flakon nach Hause.
-- **Schmuckkreation**: 2 Std., Ringe, Armbänder oder Halsketten, je nachdem, was man gern tragen möchte.
-- **Kerzenkreation**: 2 Std. 15 Min., Wachs, Duft und Gefäß nach Wahl.
+- **Schmuckkreation**: 1 Std. 30, eine Halskette oder ein Armband, 15 Charms inklusive.
+- **Kerzenkreation**: 2 Std. 15, eine Kerze aus Sojawachs: Farben, Dekorationen und Duft nach Wahl.
 - **Selbsthärtender Ton**: 2 Std., ein Objekt, das man selbst formt und das ohne Ofen trocknet.
-- **Mosaik**: 2 Std. 30 Min., der längste Workshop, für einen Topfuntersetzer oder ein kleines Bild.
+- **Mosaik**: 2 Std. 30, der längste Workshop, für einen kleinen Gegenstand je nach Trägern des Tages.
 
-Es sind keine Vorkenntnisse nötig, das Team begleitet jeden Schritt. Die Gruppen können je nach Workshop bis zu 30 oder 40 Personen umfassen, und Break-it kommt auch zu Unternehmen oder zu Ihnen nach Hause, überall in Belgien.
+Vorkenntnisse sind nicht nötig: Der Parfüm-Workshop wird angeleitet, die anderen sind freie Sessions, das Team ist in Reichweite. Das Atelier empfängt bis zu 24 Personen gleichzeitig, und Break-it kommt auch in Unternehmen oder nach Hause, überall in Belgien.
 
 ## Für wen
 
@@ -33,5 +33,4 @@ Das Date zu zweit, das mal etwas anderes ist als ein Restaurantbesuch, der Gebur
 
 - **Öffnungszeiten**: Montag bis Freitag von 13 bis 20 Uhr, am Wochenende von 10 bis 20 Uhr.
 - **Preis pro Person**: Parfüm 70 €, Schmuck 35 €, Kerzen 55 €, Ton 35 €, Mosaik 60 €, Material inklusive.
-- **Reservierung**: nicht nötig, wenn man allein, zu zweit oder in einer kleinen Gruppe kommt. Pflicht ab 6 Personen und für Workshops außer Haus, über das Formular auf der Website. Kostenloses Angebot innerhalb von 24 Std.
-- **Metro**: Sainte-Catherine (Linien 1 und 5), 3 Gehminuten entfernt.
+- **Reservierung**: online auf der Website, mit Zahlung bei der Buchung. Für Gruppen und Workshops außer Haus: kostenloses Angebot innerhalb von 24 Stunden über das Formular auf der Website.

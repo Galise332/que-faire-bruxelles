@@ -18,12 +18,12 @@ La doi pași de piața de pește, în spatele unei vitrine din rue de Flandre, i
 Cinci ateliere, tot materialul inclus, susținute în franceză sau în engleză:
 
 - **Creare de parfum**: 1h, îți compui propriul parfum din note de vârf, de inimă și de bază și pleci cu flaconul tău.
-- **Creare de bijuterii**: 2h, inele, brățări sau coliere, după ce ai chef să porți.
-- **Creare de lumânări**: 2h15, ceară, parfum și recipient la alegere.
+- **Creare de bijuterii**: 1h30, un colier sau o brățară, cu 15 charmuri incluse.
+- **Creare de lumânări**: 2h15, o lumânare din ceară de soia: culori, decorațiuni și parfum la alegere.
 - **Argilă care se întărește singură**: 2h, un obiect pe care îl modelezi și care se usucă fără cuptor.
-- **Mozaic**: 2h30, cel mai lung atelier, pentru un suport de oală sau un tablou mic.
+- **Mozaic**: 2h30, cel mai lung atelier, pentru un obiect mic, în funcție de suporturile zilei.
 
-Nu e nevoie de nicio abilitate, echipa te ghidează la fiecare etapă. Grupurile pot ajunge la 30 sau 40 de persoane, în funcție de atelier, iar Break-it se deplasează și la companii sau la domiciliu, oriunde în Belgia.
+Nu este nevoie de nicio experiență: atelierul de parfum este ghidat, celelalte sunt sesiuni libere, cu echipa la îndemână. Atelierul primește până la 24 de persoane în același timp, iar Break-it se deplasează și la companii sau la domiciliu, oriunde în Belgia.
 
 ## Pentru cine
 
@@ -33,5 +33,4 @@ Nu e nevoie de nicio abilitate, echipa te ghidează la fiecare etapă. Grupurile
 
 - **Program**: de luni până vineri între 13:00 și 20:00, în weekend între 10:00 și 20:00.
 - **Preț per persoană**: parfum 70 €, bijuterii 35 €, lumânări 55 €, argilă 35 €, mozaic 60 €, materiale incluse.
-- **Rezervare**: nu este necesară dacă vii singur, în doi sau într-un grup mic. Obligatorie începând de la 6 persoane și pentru atelierele în afara spațiului, prin formularul de pe site. Ofertă gratuită în 24 h.
-- **Metrou**: Sainte-Catherine (liniile 1 și 5), la 3 minute pe jos.
+- **Rezervare**: online pe site, cu plata în momentul rezervării. Pentru grupuri și ateliere în afara locației, ofertă gratuită în 24 de ore prin formularul de pe site.

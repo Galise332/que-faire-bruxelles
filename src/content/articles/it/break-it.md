@@ -18,12 +18,12 @@ A due passi dal mercato del pesce, dietro una vetrina di rue de Flandre, si entr
 Cinque laboratori, tutto il materiale incluso, condotti in francese o in inglese:
 
 - **Creazione di profumo**: 1 h, si compone la propria fragranza a partire da note di testa, di cuore e di fondo, e si porta a casa il proprio flacone.
-- **Creazione di gioielli**: 2 h, anelli, bracciali o collane, a seconda di ciò che si ha voglia di indossare.
-- **Creazione di candele**: 2 h 15 min, cera, profumo e contenitore a scelta.
+- **Creazione di gioielli**: 1h30, una collana o un braccialetto, con 15 charm inclusi.
+- **Creazione di candele**: 2h15, una candela in cera di soia: colori, decorazioni e profumazione a scelta.
 - **Argilla autoindurente**: 2 h, un oggetto che si modella e che asciuga senza forno.
-- **Mosaico**: 2 h 30 min, il laboratorio più lungo, per un sottopentola o un piccolo quadro.
+- **Mosaico**: 2h30, il laboratorio più lungo, per un piccolo oggetto secondo i supporti del giorno.
 
-Non è richiesta alcuna competenza, il team guida ogni fase. I gruppi possono arrivare a 30 o 40 persone a seconda del laboratorio, e Break-it si sposta anche presso aziende o a domicilio in tutto il Belgio.
+Non serve alcuna esperienza: il laboratorio di profumo è guidato, gli altri sono sessioni libere, con il team a portata di mano. L'atelier accoglie fino a 24 persone contemporaneamente, e Break-it si sposta anche in azienda o a domicilio in tutto il Belgio.
 
 ## Per chi
 
@@ -33,5 +33,4 @@ L'appuntamento di coppia che cambia dal solito ristorante, il compleanno di un r
 
 - **Orari**: dal lunedì al venerdì dalle 13 alle 20, nel fine settimana dalle 10 alle 20.
 - **Prezzo a persona**: profumo 70 €, gioielli 35 €, candele 55 €, argilla 35 €, mosaico 60 €, materiale incluso.
-- **Prenotazione**: non necessaria per venire da soli, in due o in un piccolo gruppo. Obbligatoria a partire da 6 persone e per i laboratori fuori sede, tramite il modulo del sito. Preventivo gratuito entro 24 h.
-- **Metro**: Sainte-Catherine (linee 1 e 5), a 3 minuti a piedi.
+- **Prenotazione**: online sul sito, con pagamento al momento della prenotazione. Per i gruppi e i laboratori fuori sede, preventivo gratuito entro 24 ore tramite il modulo del sito.

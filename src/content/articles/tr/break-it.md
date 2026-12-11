@@ -18,12 +18,12 @@ Balık Pazarı'na iki adım mesafede, rue de Flandre'daki bir vitrinin ardında,
 Tüm malzemesi dahil, Fransızca veya İngilizce yürütülen beş atölye:
 
 - **Parfüm tasarımı**: 1 saat, üst, orta ve alt notalardan kendi kokunuzu oluşturuyor ve şişenizle birlikte ayrılıyorsunuz.
-- **Takı tasarımı**: 2 saat, ne takmak istiyorsanız ona göre yüzük, bilezik veya kolye.
-- **Mum tasarımı**: 2 saat 15 dakika, balmumu, koku ve kap seçimi size ait.
+- **Takı tasarımı**: 1 saat 30 dk, bir kolye veya bileklik, 15 charm dahil.
+- **Mum tasarımı**: 2 saat 15 dk, soya mumundan bir mum: renkler, süslemeler ve koku seçiminize göre.
 - **Kendiliğinden sertleşen kil**: 2 saat, kendi şekillendirdiğiniz ve fırına gerek kalmadan kuruyan bir nesne.
-- **Mozaik**: 2 saat 30 dakika, en uzun atölye; bir tencere altlığı veya küçük bir tablo için.
+- **Mozaik**: 2 saat 30 dk, en uzun atölye, günün malzemelerine göre küçük bir nesne.
 
-Hiçbir beceri gerekmiyor, ekip her aşamada size rehberlik ediyor. Gruplar atölyeye göre 30 veya 40 kişiye kadar çıkabiliyor ve Break-it Belçika'nın her yerinde şirketlere veya evlere de gidiyor.
+Hiçbir deneyim gerekmez: parfüm atölyesi rehberlidir, diğerleri serbest seanstır ve ekip yakınınızdadır. Atölye aynı anda en fazla 24 kişi ağırlar; Break-it ayrıca Belçika'nın her yerinde şirketlere veya evlere gelir.
 
 ## Kimler için
 
@@ -33,5 +33,4 @@ Restoranın dışında bir değişiklik arayan çiftler, bir gencin ya da yetiş
 
 - **Çalışma saatleri**: pazartesiden cumaya 13.00-20.00, hafta sonu 10.00-20.00.
 - **Kişi başı fiyat**: parfüm 70 €, takı 35 €, mum 55 €, kil 35 €, mozaik 60 €, malzeme dahil.
-- **Rezervasyon**: tek başına, iki kişi veya küçük grup olarak gelmek için gerekli değil. 6 kişiden itibaren ve atölye dışı etkinlikler için zorunlu; sitedeki form üzerinden yapılıyor. 24 saat içinde ücretsiz teklif.
-- **Metro**: Sainte-Catherine (1 ve 5 numaralı hatlar), yürüyerek 3 dakika.
+- **Rezervasyon**: sitede çevrimiçi, ödeme rezervasyon sırasında yapılır. Gruplar ve dışarıda yapılan atölyeler için sitedeki form üzerinden 24 saat içinde ücretsiz teklif.

@@ -18,12 +18,12 @@ A stone's throw from the Fish Market, behind a shopfront on Rue de Flandre, you 
 Five workshops, all materials included, run in French or English:
 
 - **Perfume making**: 1h, you compose your own fragrance from top, heart and base notes, and leave with your bottle.
-- **Jewellery making**: 2h, rings, bracelets or necklaces, depending on what you feel like wearing.
-- **Candle making**: 2h15, wax, scent and container of your choice.
+- **Jewellery making**: 1h30, a necklace or a bracelet, with 15 charms included.
+- **Candle making**: 2h15, a soy wax candle: colours, decorations and scent of your choice.
 - **Air-dry clay**: 2h, an object you shape yourself and that dries without an oven.
-- **Mosaic**: 2h30, the longest workshop, for a trivet or a small picture.
+- **Mosaic**: 2h30, the longest workshop, for a small object depending on the day's supports.
 
-No skills are required, the team guides you through every step. Groups can reach 30 or 40 people depending on the workshop, and Break-it also comes to companies or to your home anywhere in Belgium.
+No skills are needed: the perfume workshop is guided, the others are free sessions, with the team close at hand. The studio hosts up to 24 people at the same time, and Break-it also travels to companies or homes anywhere in Belgium.
 
 ## Who it's for
 
@@ -33,5 +33,4 @@ The date night that makes a change from the restaurant, a teenager's or an adult
 
 - **Opening hours**: Monday to Friday from 1 pm to 8 pm, weekends from 10 am to 8 pm.
 - **Price per person**: perfume €70, jewellery €35, candles €55, clay €35, mosaic €60, materials included.
-- **Booking**: not needed if you come alone, as a pair or in a small group. Mandatory from 6 people and for off-site workshops, via the form on the website. Free quote within 24 hours.
-- **Metro**: Sainte-Catherine (lines 1 and 5), a 3-minute walk.
+- **Booking**: online on the website, with payment at the time of booking. For groups and off-site workshops, free quote within 24 hours via the form on the website.

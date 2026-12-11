@@ -18,12 +18,12 @@ A dois passos do mercado do peixe, atrás de uma montra da rue de Flandre, entra
 Cinco workshops, todo o material incluído, orientados em francês ou em inglês:
 
 - **Criação de perfume**: 1h, compõe a sua própria fragrância a partir de notas de topo, de coração e de fundo, e leva o seu frasco.
-- **Criação de joias**: 2h, anéis, pulseiras ou colares, conforme o que apetecer usar.
-- **Criação de velas**: 2h15, cera, perfume e recipiente à escolha.
+- **Criação de joias**: 1h30, um colar ou uma pulseira, com 15 charms incluídos.
+- **Criação de velas**: 2h15, uma vela de cera de soja: cores, decorações e aroma à escolha.
 - **Argila de secagem ao ar**: 2h, um objeto que se modela e que seca sem forno.
-- **Mosaico**: 2h30, o workshop mais longo, para um descanso de panelas ou um pequeno quadro.
+- **Mosaico**: 2h30, o workshop mais longo, para um pequeno objeto consoante os suportes do dia.
 
-Não é preciso nenhuma competência, a equipa orienta cada etapa. Os grupos podem chegar a 30 ou 40 pessoas consoante o workshop, e a Break-it também se desloca a empresas ou ao domicílio em toda a Bélgica.
+Não é preciso experiência: o workshop de perfume é guiado, os outros são sessões livres, com a equipa por perto. O atelier recebe até 24 pessoas em simultâneo, e a Break-it também se desloca a empresas ou a casa em toda a Bélgica.
 
 ## Para quem
 
@@ -33,5 +33,4 @@ O encontro a dois que foge ao restaurante, o aniversário de um adolescente ou d
 
 - **Horários**: de segunda a sexta das 13h às 20h, ao fim de semana das 10h às 20h.
 - **Preço por pessoa**: perfume 70 €, joias 35 €, velas 55 €, argila 35 €, mosaico 60 €, material incluído.
-- **Reserva**: não é necessária para vir sozinho, a dois ou em pequeno grupo. Obrigatória a partir de 6 pessoas e para os workshops fora do espaço, através do formulário do site. Orçamento gratuito em 24 h.
-- **Metro**: Sainte-Catherine (linhas 1 e 5), a 3 minutos a pé.
+- **Reserva**: online no site, com pagamento no momento da reserva. Para grupos e workshops fora do atelier, orçamento gratuito em 24 horas através do formulário do site.

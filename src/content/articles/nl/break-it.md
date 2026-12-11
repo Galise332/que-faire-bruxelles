@@ -18,12 +18,12 @@ Vlak bij de Vismarkt, achter een gevel in de Vlaamsesteenweg, stap je een grote 
 Vijf workshops, al het materiaal inbegrepen, gegeven in het Frans of het Engels:
 
 - **Parfum maken**: 1u, je stelt je eigen geur samen uit kop-, hart- en basisnoten en gaat naar huis met je flesje.
-- **Juwelen maken**: 2u, ringen, armbanden of kettingen, naargelang wat je wilt dragen.
-- **Kaarsen maken**: 2u15, was, geur en houder naar keuze.
+- **Juwelen maken**: 1u30, een halsketting of een armband, met 15 bedels inbegrepen.
+- **Kaarsen maken**: 2u15, een kaars van sojawas: kleuren, decoraties en geur naar keuze.
 - **Zelfhardende klei**: 2u, een voorwerp dat je zelf vormt en dat zonder oven droogt.
-- **Mozaïek**: 2u30, de langste workshop, voor een onderzetter of een klein schilderij.
+- **Mozaïek**: 2u30, de langste workshop, voor een klein voorwerp volgens de dragers van de dag.
 
-Geen enkele vaardigheid vereist, het team begeleidt je bij elke stap. Groepen kunnen tot 30 of 40 personen groot zijn, afhankelijk van de workshop, en Break-it komt ook naar bedrijven of bij mensen thuis, overal in België.
+Je hebt geen ervaring nodig: de parfumworkshop wordt begeleid, de andere zijn vrije sessies, met het team binnen handbereik. Het atelier ontvangt tot 24 personen tegelijk, en Break-it komt ook naar bedrijven of bij je thuis, overal in België.
 
 ## Voor wie
 
@@ -33,5 +33,4 @@ De date voor twee die eens iets anders is dan het restaurant, de verjaardag van 
 
 - **Openingstijden**: maandag tot vrijdag van 13u tot 20u, in het weekend van 10u tot 20u.
 - **Prijs per persoon**: parfum 70 €, juwelen 35 €, kaarsen 55 €, klei 35 €, mozaïek 60 €, materiaal inbegrepen.
-- **Reservatie**: niet nodig als je alleen, met z'n tweeën of in een kleine groep komt. Verplicht vanaf 6 personen en voor workshops buiten de muren, via het formulier op de website. Gratis offerte binnen 24 u.
-- **Metro**: Sainte-Catherine (lijnen 1 en 5), 3 minuten te voet.
+- **Reservatie**: online op de website, met betaling bij het reserveren. Voor groepen en workshops op locatie: gratis offerte binnen 24 uur via het formulier op de website.

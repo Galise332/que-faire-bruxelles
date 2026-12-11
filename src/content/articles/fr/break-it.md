@@ -1,6 +1,6 @@
 ---
 title: "Break-it : l'atelier créatif de la rue de Flandre où l'on repart avec sa création"
-description: "Parfum, bijoux, bougies, argile ou mosaïque : un atelier de 1 à 2h30 à Sainte-Catherine, sans compétence requise, pour un anniversaire, un team building ou un après-midi entre amis."
+description: "Parfum, bijoux, bougies, argile ou mosaïque : un atelier de 1 à 2h30 rue de Flandre, sans compétence requise, pour un anniversaire, un team building ou un après-midi entre amis."
 date: 2026-10-16
 category: activites
 address: "Rue de Flandre 73, 1000 Bruxelles"
@@ -18,12 +18,12 @@ image_credit: "Photo : Break-it"
 Cinq ateliers, tout le matériel compris, animés en français ou en anglais :
 
 - **Création de parfum** : 1h, on compose sa propre fragrance à partir de notes de tête, de cœur et de fond, et on repart avec son flacon.
-- **Création de bijoux** : 2h, bagues, bracelets ou colliers, selon ce qu'on a envie de porter.
-- **Création de bougies** : 2h15, cire, parfum et contenant au choix.
+- **Création de bijoux** : 1h30, un collier ou un bracelet, avec 15 charms inclus.
+- **Création de bougies** : 2h15, une bougie en cire de soja : couleurs, décorations et senteur au choix.
 - **Argile autodurcissante** : 2h, un objet qu'on modèle et qui sèche sans four.
-- **Mosaïque** : 2h30, l'atelier le plus long, pour un dessous de plat ou un petit tableau.
+- **Mosaïque** : 2h30, l'atelier le plus long, pour un petit objet selon les supports du jour.
 
-Aucune compétence n'est demandée, l'équipe guide chaque étape. Les groupes vont jusqu'à 30 ou 40 personnes selon l'atelier, et Break-it se déplace aussi en entreprise ou à domicile partout en Belgique.
+Aucune compétence n'est demandée : l'atelier parfum est guidé, les autres se font en session libre, avec l'équipe à portée de main. L'atelier accueille jusqu'à 24 personnes en même temps, et Break-it se déplace aussi en entreprise ou à domicile partout en Belgique.
 
 ## Pour qui
 
@@ -33,5 +33,4 @@ Le rendez-vous en couple qui change du restaurant, l'anniversaire d'un ado ou d'
 
 - **Horaires** : du lundi au vendredi de 13h à 20h, le week-end de 10h à 20h.
 - **Prix par personne** : parfum 70 €, bijoux 35 €, bougies 55 €, argile 35 €, mosaïque 60 €, matériel inclus.
-- **Réservation** : pas nécessaire pour venir seul, à deux ou en petit groupe. Obligatoire à partir de 6 personnes et pour les ateliers hors les murs, via le formulaire du site. Devis gratuit sous 24 h.
-- **Métro** : Sainte-Catherine (lignes 1 et 5), à 3 minutes à pied.
+- **Réservation** : en ligne sur le site, avec paiement au moment de réserver. Pour les groupes et les ateliers hors les murs, devis gratuit sous 24 h via le formulaire du site.
