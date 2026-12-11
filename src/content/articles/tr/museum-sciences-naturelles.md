@@ -1,16 +1,16 @@
 ---
-title: "Muséum des Sciences naturelles: Avrupa'nın en büyük dinozor galerisi, rue Vautier"
+title: "Institut des Sciences naturelles: Avrupa'nın en büyük dinozor galerisi, rue Vautier"
 description: "Bernissart iguanodonlarından T. rex Stan'in replikasına: 3000 m² dinozor, 850'den fazla hayvan ve 25 insan türü, Avrupa Parlamentosu'nun yakınında. 3-25 yaş için 6 €'dan başlayan fiyatlar."
 date: 2026-12-10
 category: activites
 address: "Rue Vautier 29, 1000 Bruxelles"
 website: "https://www.naturalsciences.be/fr/musee"
-maps: "https://www.google.com/maps/search/?api=1&query=Museum+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
+maps: "https://www.google.com/maps/search/?api=1&query=Institut+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
 image: ../img/museum-sciences-naturelles.jpg
-image_credit: "Photo : Muséum des Sciences naturelles"
+image_credit: "Photo : Institut des Sciences naturelles"
 ---
 
-Belçika'daki bir kömür madeninde 322 metre derinlikte bulunan otuz kadar iguanodon, 12 metre uzunluğunda bir tiranozor, 435 kiloluk bir göktaşı: rue Vautier'deki Muséum des Sciences naturelles'e "bir müze daha" görmek için gelinmez. Buraya Avrupa'nın tamamen dinozorlara ayrılmış en büyük salonunu görmek için gelinir ve çoğu zaman bütün öğleden sonra burada geçer.
+Belçika'daki bir kömür madeninde 322 metre derinlikte bulunan otuz kadar iguanodon, 12 metre uzunluğunda bir tiranozor, 435 kiloluk bir göktaşı: rue Vautier'deki Institut des Sciences naturelles'e "bir müze daha" görmek için gelinmez. Buraya Avrupa'nın tamamen dinozorlara ayrılmış en büyük salonunu görmek için gelinir ve çoğu zaman bütün öğleden sonra burada geçer.
 
 ## Burada ne yapılır
 

@@ -1,16 +1,16 @@
 ---
-title: "Muséum des Sciences naturelles: cea mai mare galerie de dinozauri din Europa, rue Vautier"
+title: "Institut des Sciences naturelles: cea mai mare galerie de dinozauri din Europa, rue Vautier"
 description: "De la iguanodonii din Bernissart la replica lui Stan, T. rex-ul, 3000 m² de dinozauri, peste 850 de animale și 25 de specii umane, lângă Parlamentul European. De la 6 € pentru 3-25 de ani."
 date: 2026-12-10
 category: activites
 address: "Rue Vautier 29, 1000 Bruxelles"
 website: "https://www.naturalsciences.be/fr/musee"
-maps: "https://www.google.com/maps/search/?api=1&query=Museum+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
+maps: "https://www.google.com/maps/search/?api=1&query=Institut+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
 image: ../img/museum-sciences-naturelles.jpg
-image_credit: "Photo : Muséum des Sciences naturelles"
+image_credit: "Photo : Institut des Sciences naturelles"
 ---
 
-Vreo treizeci de iguanodoni găsiți la 322 de metri adâncime într-o mină de cărbune belgiană, un tiranozaur lung de 12 metri, un meteorit de 435 de kilograme: la Muséum des Sciences naturelles, pe rue Vautier, nu vii pentru „încă un muzeu”. Vii să vezi cea mai mare sală din Europa dedicată în întregime dinozaurilor și, de multe ori, îți petreci aici toată după-amiaza.
+Vreo treizeci de iguanodoni găsiți la 322 de metri adâncime într-o mină de cărbune belgiană, un tiranozaur lung de 12 metri, un meteorit de 435 de kilograme: la Institut des Sciences naturelles, pe rue Vautier, nu vii pentru „încă un muzeu”. Vii să vezi cea mai mare sală din Europa dedicată în întregime dinozaurilor și, de multe ori, îți petreci aici toată după-amiaza.
 
 ## Ce poți face aici
 

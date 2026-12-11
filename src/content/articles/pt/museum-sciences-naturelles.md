@@ -1,16 +1,16 @@
 ---
-title: "Museu de Ciências Naturais: a maior galeria de dinossauros da Europa, rue Vautier"
+title: "Instituto de Ciências Naturais: a maior galeria de dinossauros da Europa, rue Vautier"
 description: "Dos iguanodontes de Bernissart à réplica de Stan, o T. rex: 3000 m² de dinossauros, mais de 850 animais e 25 espécies humanas, perto do Parlamento Europeu. A partir de 6 € dos 3 aos 25 anos."
 date: 2026-12-10
 category: activites
 address: "Rue Vautier 29, 1000 Bruxelles"
 website: "https://www.naturalsciences.be/fr/musee"
-maps: "https://www.google.com/maps/search/?api=1&query=Museum+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
+maps: "https://www.google.com/maps/search/?api=1&query=Institut+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
 image: ../img/museum-sciences-naturelles.jpg
-image_credit: "Photo : Muséum des Sciences naturelles"
+image_credit: "Photo : Institut des Sciences naturelles"
 ---
 
-Cerca de trinta iguanodontes encontrados a 322 metros de profundidade numa mina de carvão belga, um tiranossauro com 12 metros de comprimento, um meteorito de 435 quilos: ao Muséum des Sciences naturelles, na rue Vautier, não se vem por «mais um museu». Vem-se ver a maior sala da Europa inteiramente dedicada aos dinossauros, e muitas vezes passa-se lá a tarde toda.
+Cerca de trinta iguanodontes encontrados a 322 metros de profundidade numa mina de carvão belga, um tiranossauro com 12 metros de comprimento, um meteorito de 435 quilos: ao Instituto de Ciências Naturais, na rue Vautier, não se vem por «mais um museu». Vem-se ver a maior sala da Europa inteiramente dedicada aos dinossauros, e muitas vezes passa-se lá a tarde toda.
 
 ## O que se faz lá
 

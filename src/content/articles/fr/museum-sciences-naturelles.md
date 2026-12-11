@@ -1,16 +1,16 @@
 ---
-title: "Muséum des Sciences naturelles : la plus grande galerie de dinosaures d'Europe, rue Vautier"
+title: "Institut des Sciences naturelles : la plus grande galerie de dinosaures d'Europe, rue Vautier"
 description: "Des iguanodons de Bernissart à la réplique de Stan le T. rex, 3000 m² de dinosaures, plus de 850 animaux et 25 espèces humaines, près du Parlement européen. Dès 6 € pour les 3-25 ans."
 date: 2026-12-10
 category: activites
 address: "Rue Vautier 29, 1000 Bruxelles"
 website: "https://www.naturalsciences.be/fr/musee"
-maps: "https://www.google.com/maps/search/?api=1&query=Museum+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
+maps: "https://www.google.com/maps/search/?api=1&query=Institut+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
 image: ../img/museum-sciences-naturelles.jpg
-image_credit: "Photo : Muséum des Sciences naturelles"
+image_credit: "Photo : Institut des Sciences naturelles"
 ---
 
-Une trentaine d'iguanodons retrouvés à 322 mètres de profondeur dans un charbonnage belge, un tyrannosaure de 12 mètres de long, une météorite de 435 kilos : au Muséum des Sciences naturelles, rue Vautier, on ne vient pas pour « un musée de plus ». On vient voir la plus grande salle d'Europe entièrement consacrée aux dinosaures, et on y passe souvent l'après-midi.
+Une trentaine d'iguanodons retrouvés à 322 mètres de profondeur dans un charbonnage belge, un tyrannosaure de 12 mètres de long, une météorite de 435 kilos : à l'Institut des Sciences naturelles, rue Vautier, on ne vient pas pour « un musée de plus ». On vient voir la plus grande salle d'Europe entièrement consacrée aux dinosaures, et on y passe souvent l'après-midi.
 
 ## Ce qu'on y fait
 

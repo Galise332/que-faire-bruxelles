@@ -1,16 +1,16 @@
 ---
-title: "Muséum des Sciences naturelles：欧洲最大的恐龙展厅，位于 rue Vautier"
+title: "Institut des Sciences naturelles：欧洲最大的恐龙展厅，位于 rue Vautier"
 description: "从 Bernissart 禽龙到霸王龙 Stan 的复制品，3000 平方米的恐龙展厅、850 多件动物标本和 25 个人类物种，紧邻欧洲议会。3 至 25 岁 6 欧元起。"
 date: 2026-12-10
 category: activites
 address: "Rue Vautier 29, 1000 Bruxelles"
 website: "https://www.naturalsciences.be/fr/musee"
-maps: "https://www.google.com/maps/search/?api=1&query=Museum+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
+maps: "https://www.google.com/maps/search/?api=1&query=Institut+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
 image: ../img/museum-sciences-naturelles.jpg
-image_credit: "Photo : Muséum des Sciences naturelles"
+image_credit: "Photo : Institut des Sciences naturelles"
 ---
 
-在比利时一座煤矿 322 米深处发现的约三十只禽龙、一具长 12 米的霸王龙、一块重 435 公斤的陨石：来到 rue Vautier 的 Muséum des Sciences naturelles，可不是为了看“又一座博物馆”。人们是来看欧洲最大的恐龙专题展厅的，而且往往一待就是一个下午。
+在比利时一座煤矿 322 米深处发现的约三十只禽龙、一具长 12 米的霸王龙、一块重 435 公斤的陨石：来到 rue Vautier 的 Institut des Sciences naturelles，可不是为了看“又一座博物馆”。人们是来看欧洲最大的恐龙专题展厅的，而且往往一待就是一个下午。
 
 ## 在这里可以做什么
 

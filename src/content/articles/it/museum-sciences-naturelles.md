@@ -1,16 +1,16 @@
 ---
-title: "Museo di Scienze Naturali: la più grande galleria di dinosauri d'Europa, rue Vautier"
+title: "Istituto di Scienze Naturali: la più grande galleria di dinosauri d'Europa, rue Vautier"
 description: "Dagli iguanodonti di Bernissart alla replica di Stan il T. rex: 3000 m² di dinosauri, oltre 850 animali e 25 specie umane, vicino al Parlamento europeo. Da 6 € per i 3-25 anni."
 date: 2026-12-10
 category: activites
 address: "Rue Vautier 29, 1000 Bruxelles"
 website: "https://www.naturalsciences.be/fr/musee"
-maps: "https://www.google.com/maps/search/?api=1&query=Museum+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
+maps: "https://www.google.com/maps/search/?api=1&query=Institut+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
 image: ../img/museum-sciences-naturelles.jpg
-image_credit: "Photo : Muséum des Sciences naturelles"
+image_credit: "Photo : Institut des Sciences naturelles"
 ---
 
-Una trentina di iguanodonti ritrovati a 322 metri di profondità in una miniera di carbone belga, un tirannosauro lungo 12 metri, un meteorite di 435 chili: al Muséum des Sciences naturelles, in rue Vautier, non si viene per «l'ennesimo museo». Si viene a vedere la sala più grande d'Europa interamente dedicata ai dinosauri, e spesso ci si passa tutto il pomeriggio.
+Una trentina di iguanodonti ritrovati a 322 metri di profondità in una miniera di carbone belga, un tirannosauro lungo 12 metri, un meteorite di 435 chili: all'Istituto di Scienze Naturali, in rue Vautier, non si viene per «l'ennesimo museo». Si viene a vedere la sala più grande d'Europa interamente dedicata ai dinosauri, e spesso ci si passa tutto il pomeriggio.
 
 ## Cosa si fa
 

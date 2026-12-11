@@ -1,16 +1,16 @@
 ---
-title: "Muséum des Sciences naturelles: самая большая галерея динозавров в Европе, rue Vautier"
+title: "Institut des Sciences naturelles: самая большая галерея динозавров в Европе, rue Vautier"
 description: "От игуанодонов из Bernissart до копии T. rex по имени Stan: 3000 м² динозавров, более 850 животных и 25 видов людей рядом с Европарламентом. От 6 € для посетителей 3–25 лет."
 date: 2026-12-10
 category: activites
 address: "Rue Vautier 29, 1000 Bruxelles"
 website: "https://www.naturalsciences.be/fr/musee"
-maps: "https://www.google.com/maps/search/?api=1&query=Museum+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
+maps: "https://www.google.com/maps/search/?api=1&query=Institut+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
 image: ../img/museum-sciences-naturelles.jpg
-image_credit: "Photo : Muséum des Sciences naturelles"
+image_credit: "Photo : Institut des Sciences naturelles"
 ---
 
-Около тридцати игуанодонов, найденных на глубине 322 метров в бельгийской угольной шахте, тираннозавр длиной 12 метров, метеорит весом 435 килограммов: в Muséum des Sciences naturelles на rue Vautier приходят не ради «ещё одного музея». Сюда идут, чтобы увидеть самый большой в Европе зал, целиком посвящённый динозаврам, и часто проводят здесь всю вторую половину дня.
+Около тридцати игуанодонов, найденных на глубине 322 метров в бельгийской угольной шахте, тираннозавр длиной 12 метров, метеорит весом 435 килограммов: в Institut des Sciences naturelles на rue Vautier приходят не ради «ещё одного музея». Сюда идут, чтобы увидеть самый большой в Европе зал, целиком посвящённый динозаврам, и часто проводят здесь всю вторую половину дня.
 
 ## Что здесь делать
 

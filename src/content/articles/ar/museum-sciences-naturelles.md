@@ -1,16 +1,16 @@
 ---
-title: "Muséum des Sciences naturelles: أكبر معرض للديناصورات في أوروبا، rue Vautier"
+title: "Institut des Sciences naturelles: أكبر معرض للديناصورات في أوروبا، rue Vautier"
 description: "من إغوانودونات Bernissart إلى نسخة Stan الـT. rex، مساحة 3000 م² للديناصورات، وأكثر من 850 حيوانًا و25 نوعًا بشريًا، قرب البرلمان الأوروبي. ابتداءً من 6 € لمن هم بين 3 و25 عامًا."
 date: 2026-12-10
 category: activites
 address: "Rue Vautier 29, 1000 Bruxelles"
 website: "https://www.naturalsciences.be/fr/musee"
-maps: "https://www.google.com/maps/search/?api=1&query=Museum+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
+maps: "https://www.google.com/maps/search/?api=1&query=Institut+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
 image: ../img/museum-sciences-naturelles.jpg
-image_credit: "Photo : Muséum des Sciences naturelles"
+image_credit: "Photo : Institut des Sciences naturelles"
 ---
 
-نحو ثلاثين إغوانودونًا عُثر عليها على عمق 322 مترًا في منجم فحم بلجيكي، وتيرانوصور بطول 12 مترًا، ونيزك وزنه 435 كيلوغرامًا: إلى Muséum des Sciences naturelles في rue Vautier لا يأتي المرء لزيارة «متحف آخر». بل يأتي ليرى أكبر قاعة في أوروبا مخصّصة بالكامل للديناصورات، وغالبًا ما يقضي فيها فترة ما بعد الظهر كلّها.
+نحو ثلاثين إغوانودونًا عُثر عليها على عمق 322 مترًا في منجم فحم بلجيكي، وتيرانوصور بطول 12 مترًا، ونيزك وزنه 435 كيلوغرامًا: إلى Institut des Sciences naturelles في rue Vautier لا يأتي المرء لزيارة «متحف آخر». بل يأتي ليرى أكبر قاعة في أوروبا مخصّصة بالكامل للديناصورات، وغالبًا ما يقضي فيها فترة ما بعد الظهر كلّها.
 
 ## ماذا تفعل هنا
 

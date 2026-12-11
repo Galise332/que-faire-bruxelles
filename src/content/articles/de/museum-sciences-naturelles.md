@@ -1,16 +1,16 @@
 ---
-title: "Naturkundemuseum: Europas größte Dinosauriergalerie in der Rue Vautier"
+title: "Institut für Naturwissenschaften: Europas größte Dinosauriergalerie in der Rue Vautier"
 description: "Von den Iguanodons aus Bernissart bis zur Replik von T. rex Stan: 3000 m² Dinosaurier, über 850 Tiere und 25 Menschenarten, nahe dem Europäischen Parlament. Ab 6 € für 3- bis 25-Jährige."
 date: 2026-12-10
 category: activites
 address: "Rue Vautier 29, 1000 Bruxelles"
 website: "https://www.naturalsciences.be/fr/musee"
-maps: "https://www.google.com/maps/search/?api=1&query=Museum+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
+maps: "https://www.google.com/maps/search/?api=1&query=Institut+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
 image: ../img/museum-sciences-naturelles.jpg
-image_credit: "Photo : Muséum des Sciences naturelles"
+image_credit: "Photo : Institut des Sciences naturelles"
 ---
 
-Rund dreißig Iguanodons, gefunden in 322 Metern Tiefe in einer belgischen Kohlenzeche, ein 12 Meter langer Tyrannosaurus, ein 435 Kilo schwerer Meteorit: Ins Muséum des Sciences naturelles in der Rue Vautier geht man nicht für „irgendein weiteres Museum“. Man kommt für den größten Saal Europas, der ganz den Dinosauriern gewidmet ist, und bleibt oft den ganzen Nachmittag.
+Rund dreißig Iguanodons, gefunden in 322 Metern Tiefe in einer belgischen Kohlenzeche, ein 12 Meter langer Tyrannosaurus, ein 435 Kilo schwerer Meteorit: Ins Institut für Naturwissenschaften in der Rue Vautier geht man nicht für „irgendein weiteres Museum“. Man kommt für den größten Saal Europas, der ganz den Dinosauriern gewidmet ist, und bleibt oft den ganzen Nachmittag.
 
 ## Was man dort macht
 

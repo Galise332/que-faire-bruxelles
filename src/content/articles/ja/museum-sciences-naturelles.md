@@ -1,16 +1,16 @@
 ---
-title: "Muséum des Sciences naturelles：rue Vautierにあるヨーロッパ最大の恐竜ギャラリー"
+title: "Institut des Sciences naturelles：rue Vautierにあるヨーロッパ最大の恐竜ギャラリー"
 description: "BernissartのイグアノドンからT. rex「Stan」のレプリカまで。3000m²の恐竜展示、850点を超える動物、25種の人類を欧州議会のすぐ近くで。3〜25歳は6ユーロから。"
 date: 2026-12-10
 category: activites
 address: "Rue Vautier 29, 1000 Bruxelles"
 website: "https://www.naturalsciences.be/fr/musee"
-maps: "https://www.google.com/maps/search/?api=1&query=Museum+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
+maps: "https://www.google.com/maps/search/?api=1&query=Institut+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
 image: ../img/museum-sciences-naturelles.jpg
-image_credit: "Photo : Muséum des Sciences naturelles"
+image_credit: "Photo : Institut des Sciences naturelles"
 ---
 
-ベルギーの炭鉱の地下322メートルで見つかった約30体のイグアノドン、全長12メートルのティラノサウルス、重さ435キロの隕石。rue VautierのMuséum des Sciences naturellesは、「よくある博物館のひとつ」ではありません。恐竜だけを集めたヨーロッパ最大の展示室を見に来る場所で、気づけば午後いっぱい過ごしていることもしばしばです。
+ベルギーの炭鉱の地下322メートルで見つかった約30体のイグアノドン、全長12メートルのティラノサウルス、重さ435キロの隕石。rue VautierのInstitut des Sciences naturellesは、「よくある博物館のひとつ」ではありません。恐竜だけを集めたヨーロッパ最大の展示室を見に来る場所で、気づけば午後いっぱい過ごしていることもしばしばです。
 
 ## ここでできること
 

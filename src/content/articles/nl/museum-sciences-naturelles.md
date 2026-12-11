@@ -1,16 +1,16 @@
 ---
-title: "Museum voor Natuurwetenschappen: de grootste dinosauruszaal van Europa, Vautierstraat"
+title: "Instituut voor Natuurwetenschappen: de grootste dinosauruszaal van Europa, Vautierstraat"
 description: "Van de iguanodons van Bernissart tot een replica van T. rex Stan: 3000 m² dinosaurussen, meer dan 850 dieren en 25 mensensoorten, vlak bij het Europees Parlement. Vanaf € 6 voor 3-25 jaar."
 date: 2026-12-10
 category: activites
 address: "Rue Vautier 29, 1000 Bruxelles"
 website: "https://www.naturalsciences.be/fr/musee"
-maps: "https://www.google.com/maps/search/?api=1&query=Museum+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
+maps: "https://www.google.com/maps/search/?api=1&query=Institut+des+Sciences+naturelles+Rue+Vautier+29+1000+Bruxelles"
 image: ../img/museum-sciences-naturelles.jpg
-image_credit: "Photo : Muséum des Sciences naturelles"
+image_credit: "Photo : Institut des Sciences naturelles"
 ---
 
-Een dertigtal iguanodons, gevonden op 322 meter diepte in een Belgische steenkoolmijn, een tyrannosaurus van 12 meter lang, een meteoriet van 435 kilo: naar het Muséum des Sciences naturelles in de Vautierstraat ga je niet voor "zomaar een museum". Je komt er voor de grootste zaal van Europa die volledig aan dinosaurussen gewijd is, en vaak blijf je er de hele namiddag.
+Een dertigtal iguanodons, gevonden op 322 meter diepte in een Belgische steenkoolmijn, een tyrannosaurus van 12 meter lang, een meteoriet van 435 kilo: naar het Instituut voor Natuurwetenschappen in de Vautierstraat ga je niet voor "zomaar een museum". Je komt er voor de grootste zaal van Europa die volledig aan dinosaurussen gewijd is, en vaak blijf je er de hele namiddag.
 
 ## Wat je er doet
 
