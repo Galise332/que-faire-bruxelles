@@ -18,7 +18,7 @@ You can drop in at any time of day: breakfast, lunch, a sweet break, afterwork, 
 
 On weekdays, the chefs prepare a seasonal lunch. On Saturday and Sunday it is brunch time, with sweet and savoury dishes and homemade drinks. Every lunch and every brunch includes several vegetarian options. In between, homemade pies, biscuits and cakes go with the coffee.
 
-Wifi is free in the canteen, and the place has kept its old charm: exposed brickwork and vaulted ceilings. Le Phare also rents out meeting rooms and party rooms, for a team building, a workshop or a birthday.
+Wifi is free in the canteen, and the place has kept its old charm: exposed brickwork and exposed ceiling beams. Le Phare also rents out meeting rooms and party rooms, for a team building, a workshop or a birthday.
 
 ## Who it's for
 

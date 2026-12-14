@@ -18,7 +18,7 @@ Poți trece la orice oră din zi: mic-dejun, prânz, pauză dulce, afterwork și
 
 În timpul săptămânii, bucătarii pregătesc un prânz de sezon. Sâmbăta și duminica este vremea brunch-ului, cu preparate dulci și sărate și băuturi făcute în casă. Fiecare prânz și fiecare brunch are mai multe opțiuni vegetariene. Între ele, tartele, biscuiții și prăjiturile de casă însoțesc cafeaua.
 
-Wifi-ul este gratuit în cantină, iar locul și-a păstrat farmecul vechi: cărămidă aparentă și tavane boltite. Le Phare închiriază și săli de ședințe și săli de petreceri, pentru un team building, un atelier sau o aniversare.
+Wifi-ul este gratuit în cantină, iar locul și-a păstrat farmecul vechi: cărămidă aparentă și grinzi aparente pe tavan. Le Phare închiriază și săli de ședințe și săli de petreceri, pentru un team building, un atelier sau o aniversare.
 
 ## Pentru cine
 

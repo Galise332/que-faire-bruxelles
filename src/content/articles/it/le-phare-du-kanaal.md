@@ -18,7 +18,7 @@ Ci si può fermare a qualsiasi ora del giorno: colazione, pranzo, pausa dolce, a
 
 In settimana gli chef preparano un pranzo di stagione. Il sabato e la domenica è l'ora del brunch, con piatti dolci e salati e bevande fatte in casa. Ogni pranzo e ogni brunch prevede diverse opzioni vegetariane. Tra l'uno e l'altro, crostate, biscotti e torte fatti in casa accompagnano il caffè.
 
-Il wifi è gratuito nella mensa, e il locale ha conservato il suo fascino antico: mattoni a vista e soffitti a volta. Le Phare affitta anche sale riunioni e sale per feste, per un team building, un laboratorio o un compleanno.
+Il wifi è gratuito nella mensa, e il locale ha conservato il suo fascino antico: mattoni a vista e travi a vista sul soffitto. Le Phare affitta anche sale riunioni e sale per feste, per un team building, un laboratorio o un compleanno.
 
 ## Per chi
 

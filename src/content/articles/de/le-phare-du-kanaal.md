@@ -18,7 +18,7 @@ Man kann den ganzen Tag über vorbeikommen: Frühstück, Lunch, süße Pause, Af
 
 Unter der Woche bereiten die Köche einen saisonalen Lunch zu. Am Samstag und Sonntag ist Brunch-Zeit, mit süßen und herzhaften Gerichten und hausgemachten Getränken. Bei jedem Lunch und jedem Brunch gibt es mehrere vegetarische Optionen. Dazwischen passen hausgemachte Kuchen, Kekse und Torten zum Kaffee.
 
-Das WLAN in der Kantine ist kostenlos, und der Ort hat seinen alten Charme bewahrt: Sichtmauerwerk und Gewölbedecken. Le Phare vermietet außerdem Besprechungsräume und Festsäle, für ein Teambuilding, einen Workshop oder einen Geburtstag.
+Das WLAN in der Kantine ist kostenlos, und der Ort hat seinen alten Charme bewahrt: Sichtmauerwerk und sichtbare Deckenbalken. Le Phare vermietet außerdem Besprechungsräume und Festsäle, für ein Teambuilding, einen Workshop oder einen Geburtstag.
 
 ## Für wen
 

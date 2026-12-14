@@ -18,7 +18,7 @@ Można wpaść o każdej porze dnia: na śniadanie, lunch, coś słodkiego, afte
 
 W tygodniu szefowie kuchni przygotowują sezonowy lunch. W sobotę i niedzielę przychodzi pora na brunch, ze słodkimi i wytrawnymi daniami oraz domowymi napojami. Każdy lunch i każdy brunch obejmuje kilka opcji wegetariańskich. W międzyczasie do kawy pasują domowe tarty, ciastka i ciasta.
 
-Wifi w kantynie jest darmowe, a miejsce zachowało dawny urok: odsłonięte cegły i sklepione sufity. Le Phare wynajmuje też sale spotkań i sale na przyjęcia, na team building, warsztaty czy urodziny.
+Wifi w kantynie jest darmowe, a miejsce zachowało dawny urok: odsłonięte cegły i odsłonięte belki stropowe. Le Phare wynajmuje też sale spotkań i sale na przyjęcia, na team building, warsztaty czy urodziny.
 
 ## Dla kogo
 

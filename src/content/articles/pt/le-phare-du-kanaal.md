@@ -18,7 +18,7 @@ Pode-se passar a qualquer hora do dia: pequeno-almoço, almoço, pausa doce, aft
 
 Durante a semana, os chefs preparam um almoço da estação. Ao sábado e ao domingo é hora do brunch, com pratos doces e salgados e bebidas caseiras. Cada almoço e cada brunch inclui várias opções vegetarianas. Pelo meio, tartes, biscoitos e bolos caseiros acompanham o café.
 
-O wifi é gratuito na cantina, e o espaço manteve o encanto antigo: tijolo à vista e tetos abobadados. Le Phare aluga também salas de reunião e salas de festa, para um team building, um workshop ou um aniversário.
+O wifi é gratuito na cantina, e o espaço manteve o encanto antigo: tijolo à vista e vigas à vista no teto. Le Phare aluga também salas de reunião e salas de festa, para um team building, um workshop ou um aniversário.
 
 ## Para quem
 

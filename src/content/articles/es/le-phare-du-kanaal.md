@@ -18,7 +18,7 @@ Se puede pasar a cualquier hora del día: desayuno, almuerzo, pausa dulce, after
 
 Entre semana, los cocineros preparan un almuerzo de temporada. El sábado y el domingo toca brunch, con platos dulces y salados y bebidas caseras. Cada almuerzo y cada brunch incluye varias opciones vegetarianas. Entre horas, tartas, galletas y bizcochos caseros acompañan el café.
 
-El wifi es gratuito en la cantina, y el lugar ha conservado su encanto antiguo: ladrillo visto y techos abovedados. Le Phare también alquila salas de reuniones y salas de fiestas, para un team building, un taller o un cumpleaños.
+El wifi es gratuito en la cantina, y el lugar ha conservado su encanto antiguo: ladrillo visto y vigas vistas en el techo. Le Phare también alquila salas de reuniones y salas de fiestas, para un team building, un taller o un cumpleaños.
 
 ## Para quién
 

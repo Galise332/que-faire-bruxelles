@@ -18,7 +18,7 @@ On s'y pose à toute heure de la journée : petit-déjeuner, lunch, pause sucré
 
 En semaine, les chefs préparent un lunch de saison. Le samedi et le dimanche, place au brunch, avec des plats sucrés et salés et des boissons maison. Chaque lunch et chaque brunch compte plusieurs options végétariennes. Entre les deux, tartes, biscuits et gâteaux maison accompagnent le café.
 
-Le wifi est gratuit dans la cantine, et le lieu a gardé son charme ancien : briques apparentes et plafonds voûtés. Le Phare loue aussi des salles de réunion et des salles de fête, pour un team building, un atelier ou un anniversaire.
+Le wifi est gratuit dans la cantine, et le lieu a gardé son charme ancien : briques apparentes et poutres apparentes au plafond. Le Phare loue aussi des salles de réunion et des salles de fête, pour un team building, un atelier ou un anniversaire.
 
 ## Pour qui
 

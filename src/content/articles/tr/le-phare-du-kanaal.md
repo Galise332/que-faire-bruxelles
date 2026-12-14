@@ -18,7 +18,7 @@ Günün her saatinde uğranabiliyor: kahvaltı, öğle yemeği, tatlı molası, 
 
 Hafta içi şefler mevsimlik bir öğle yemeği hazırlıyor. Cumartesi ve pazar günleri sıra brunch'ta: tatlı ve tuzlu tabaklar, ev yapımı içecekler. Her öğle yemeğinde ve her brunch'ta birkaç vejetaryen seçenek bulunuyor. Arada, ev yapımı turtalar, bisküviler ve kekler kahveye eşlik ediyor.
 
-Kantinde wifi ücretsiz ve mekân eski havasını korumuş: çıplak tuğla duvarlar ve tonozlu tavanlar. Le Phare ayrıca ekip etkinliği, atölye ya da doğum günü için toplantı salonları ve kutlama salonları kiralıyor.
+Kantinde wifi ücretsiz ve mekân eski havasını korumuş: çıplak tuğla duvarlar ve açıkta bırakılmış tavan kirişleri. Le Phare ayrıca ekip etkinliği, atölye ya da doğum günü için toplantı salonları ve kutlama salonları kiralıyor.
 
 ## Kimler için
 

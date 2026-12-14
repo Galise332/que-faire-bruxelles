@@ -18,7 +18,7 @@ Je kunt er de hele dag terecht: ontbijt, lunch, zoete pauze, afterwork en brunch
 
 In de week bereiden de chefs een seizoenslunch. Op zaterdag en zondag is het tijd voor brunch, met zoete en hartige gerechten en huisgemaakte drankjes. Bij elke lunch en elke brunch zijn er meerdere vegetarische opties. Tussendoor horen huisgemaakte taarten, koekjes en cakes bij de koffie.
 
-De wifi in de kantine is gratis, en de plek heeft haar oude charme bewaard: zichtbare bakstenen en gewelfde plafonds. Le Phare verhuurt ook vergaderzalen en feestzalen, voor een teambuilding, een workshop of een verjaardag.
+De wifi in de kantine is gratis, en de plek heeft haar oude charme bewaard: zichtbare bakstenen en zichtbare balken aan het plafond. Le Phare verhuurt ook vergaderzalen en feestzalen, voor een teambuilding, een workshop of een verjaardag.
 
 ## Voor wie
 
