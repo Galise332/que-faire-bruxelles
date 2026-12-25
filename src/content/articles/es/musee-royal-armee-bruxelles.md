@@ -1,6 +1,6 @@
 ---
 title: "Museo Real del Ejército: aviones bajo la cubierta de cristal del Cincuentenario"
-description: "Un enorme hangar de aviación bajo una cubierta de cristal, con un F-16 en el centro y aviones suspendidos sobre los visitantes, en el parque del Cincuentenario. Entrada gratis el primer miércoles del mes."
+description: "Un enorme hangar de aviación bajo una cubierta de cristal, con un F-16 en el centro y aviones suspendidos sobre los visitantes, en el Cincuentenario. Entrada gratis el primer miércoles del mes."
 date: 2026-12-25
 category: sorties
 address: "Parc du Cinquantenaire 3, 1000 Bruxelles"
