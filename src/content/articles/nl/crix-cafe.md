@@ -1,6 +1,6 @@
 ---
 title: "Crix Café: het concertcafé in Sint-Gillis waar je zelf je ticketprijs kiest"
-description: "Flamenco, jazz, wereldmuziek en slaapliedjes voor kinderen: op de hoek van de Montenegrostraat en de Crickxstraat, een concertcafé met kleine huisgemaakte keuken en tickets van 12, 15 of 20 € naar keuze."
+description: "Flamenco, jazz, wereldmuziek en slaapliedjes voor kinderen: een concertcafé in Sint-Gillis met kleine huisgemaakte keuken en tickets van 12, 15 of 20 € naar keuze."
 date: 2026-12-14
 category: bars
 address: "Rue du Monténégro 44, 1060 Saint-Gilles"
